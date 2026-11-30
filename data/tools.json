@@ -831,5 +831,21 @@
     "description": "Tip management software for restaurants: automates tip pooling and tip shares with real-time POS data (policies by shift, hours, points and sales categories) and sends instant, cashless tip payouts to employees' bank of choice, with reporting by location, shift and employee. Direct integrations with leading POS systems, including Toast.",
     "pricing": "Pricing on request; no contracts or setup fees",
     "url": "https://kickfin.com/"
+  },
+  {
+    "slug": "bar-cop",
+    "name": "Bar Cop",
+    "category": "inventory",
+    "description": "Inventory and back-office software for independent bars and restaurants: count the bar and kitchen on any device in your own shelf order with a slider, auto-build order sheets, log deliveries, and calculate weekly pour, food, labor and prime cost from a count plus sales and hours (drop in POS export files or enter numbers). Also includes four performance audits, scheduling and cash/tip control, menu costing and engineering, and event bookings. Does not replace a POS; it reads exported reports rather than a direct integration.",
+    "pricing": "$149/mo per bar, or $124/mo billed annually ($1,488/yr); one plan, everything included, no per-seat fees, no contract or setup fee; 30-day free trial, no card required",
+    "url": "https://www.barcop.com/"
+  },
+  {
+    "slug": "5-out",
+    "name": "5-Out",
+    "category": "ai",
+    "description": "AI restaurant forecasting software that predicts sales and, without manual effort from the team, generates purchase lists based on forecasted sales and labor schedules based on predicted demand, to reduce waste and increase profitability. Built as a combined operations and forecasting layer for restaurants of all service types and sizes.",
+    "pricing": "$100/mo per location; annual billing available",
+    "url": "https://www.5out.io/"
   }
 ]
