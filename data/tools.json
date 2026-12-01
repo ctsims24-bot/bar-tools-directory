@@ -847,5 +847,21 @@
     "description": "AI restaurant forecasting software that predicts sales and, without manual effort from the team, generates purchase lists based on forecasted sales and labor schedules based on predicted demand, to reduce waste and increase profitability. Built as a combined operations and forecasting layer for restaurants of all service types and sizes.",
     "pricing": "$100/mo per location; annual billing available",
     "url": "https://www.5out.io/"
+  },
+  {
+    "slug": "tiphaus",
+    "name": "TipHaus",
+    "category": "scheduling",
+    "description": "Tip management software for restaurants, bars, hotels and other hospitality teams: automates tip pooling and tip sharing calculated by time of sale (with custom FOH/BOH rules, such as allocating alcohol sales to bartenders), syncs with the POS every 15 minutes to reconcile tips, refunds and timecard errors, and sends daily digital tip payouts to employee bank accounts or via HausMoney. Includes 2-click payroll exports (ADP, Toast Payroll and more), tip credit and FLSA compliance tracking, a free employee app for tip visibility, and branded QR code tipping with guest feedback.",
+    "pricing": "Pricing not published; request a demo",
+    "url": "https://www.tiphaus.com/"
+  },
+  {
+    "slug": "squirrel-pos",
+    "name": "Squirrel POS",
+    "category": "pos",
+    "description": "Restaurant and hospitality POS from Squirrel Systems, which has powered restaurant chains for 40 years: handheld POS with payments for servers, digital ordering centralized into the POS, kitchen automation that routes items to stations and syncs prep times, and cloud reporting with server scorecards. Serves independent restaurants, multi-unit brands, and hotels, resorts and casinos (support for over 25 property management systems), with integrations for inventory, labor, payroll and waitlist.",
+    "pricing": "Pricing not published; request a demo",
+    "url": "https://www.squirrelsystems.com/"
   }
 ]
