@@ -863,5 +863,21 @@
     "description": "Restaurant and hospitality POS from Squirrel Systems, which has powered restaurant chains for 40 years: handheld POS with payments for servers, digital ordering centralized into the POS, kitchen automation that routes items to stations and syncs prep times, and cloud reporting with server scorecards. Serves independent restaurants, multi-unit brands, and hotels, resorts and casinos (support for over 25 property management systems), with integrations for inventory, labor, payroll and waitlist.",
     "pricing": "Pricing not published; request a demo",
     "url": "https://www.squirrelsystems.com/"
+  },
+  {
+    "slug": "perfect-venue",
+    "name": "Perfect Venue",
+    "category": "ordering",
+    "description": "Event and private-dining management software for restaurants, bars, breweries and venues, with an AI event assistant that replies to inquiries, builds proposals and collects payment. Includes a guest portal, Express Book, events calendar, unlimited users, multiple F&B minimums and event policies, e-sign contracts, team task management, marketing analytics and an embeddable contact form; higher tiers add ACH payments, multi-day events, advanced contracting and guest questionnaires.",
+    "pricing": "Professional $199/mo per location and Premium $299/mo per location billed annually ($239/$339 monthly); Enterprise plan available; card processing 2.9% + 30¢ plus a small added fee on lower tiers; 30-day money-back guarantee",
+    "url": "https://www.perfectvenue.com/"
+  },
+  {
+    "slug": "gratuity-solutions",
+    "name": "Gratuity Solutions",
+    "category": "scheduling",
+    "description": "Patented tip management platform for enterprise hospitality, founded in 2009 and live at 15,000+ locations: automates tip pooling and distribution for credit card tips, cash tips, service charges and online-order gratuities with 150+ pooling algorithms (BOH allocation, banquet handling, state compliance), syncs with POS, time clock, HR and payroll systems, reconciles every payout before money moves, and lets employees choose how they get paid (pay card, cash, direct to bank, payroll push). Serves restaurants, hotels, nightlife, casinos and airports, with earned wage access via WageSync.",
+    "pricing": "Pricing not published; request a demo",
+    "url": "https://www.gratuitysolutions.com/"
   }
 ]
