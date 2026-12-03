@@ -879,5 +879,21 @@
     "description": "Patented tip management platform for enterprise hospitality, founded in 2009 and live at 15,000+ locations: automates tip pooling and distribution for credit card tips, cash tips, service charges and online-order gratuities with 150+ pooling algorithms (BOH allocation, banquet handling, state compliance), syncs with POS, time clock, HR and payroll systems, reconciles every payout before money moves, and lets employees choose how they get paid (pay card, cash, direct to bank, payroll push). Serves restaurants, hotels, nightlife, casinos and airports, with earned wage access via WageSync.",
     "pricing": "Pricing not published; request a demo",
     "url": "https://www.gratuitysolutions.com/"
+  },
+  {
+    "slug": "qwick",
+    "name": "Qwick",
+    "category": "scheduling",
+    "description": "Hospitality staffing platform for on-demand and ongoing coverage: post a shift and it matches, vets and confirms a best-fit pro (35+ hospitality roles, bartenders included), often same-day. Adds a favorites bench, shift templates and rosters, GPS-verified clock-in, two-way ratings, try-before-you-hire with paid working interviews, predictive-scheduling and break/overtime rule enforcement, and W-2 and 1099 payroll with instant pay.",
+    "pricing": "No contracts or minimums; pay only when shifts are filled; full-time conversion fee drops to $0 at 300 hours",
+    "url": "https://www.qwick.com/"
+  },
+  {
+    "slug": "instawork",
+    "name": "Instawork",
+    "category": "scheduling",
+    "description": "AI-powered staffing marketplace that matches businesses, including dining facilities and stadiums and events, with vetted workers for short-term, long-term temporary and permanent roles. Workers get background checks, skill assessments and position-specific training; operators get searchable worker profiles, pre-shift announcements, geofenced time tracking and paid backup workers to cut no-shows. Available in 400+ cities.",
+    "pricing": "Pricing not published; request a quote",
+    "url": "https://www.instawork.com/"
   }
 ]
