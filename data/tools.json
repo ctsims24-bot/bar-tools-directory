@@ -895,5 +895,21 @@
     "description": "AI-powered staffing marketplace that matches businesses, including dining facilities and stadiums and events, with vetted workers for short-term, long-term temporary and permanent roles. Workers get background checks, skill assessments and position-specific training; operators get searchable worker profiles, pre-shift announcements, geofenced time tracking and paid backup workers to cut no-shows. Available in 400+ cities.",
     "pricing": "Pricing not published; request a quote",
     "url": "https://www.instawork.com/"
+  },
+  {
+    "slug": "birchstreet-smart-inventory",
+    "name": "BirchStreet Smart Inventory",
+    "category": "inventory",
+    "description": "Hospitality inventory module from BirchStreet (accubar.com now points here) that unifies stock review, counting, variance and replenishment insights across locations. An AI-powered mobile counting app identifies items and detects liquor fill levels from your phone; built-in audit trails and instant exception alerts trim month-end counts, and teams act on POs, requisitions, RFQs and transfers without leaving the workspace. Part of BirchStreet's hospitality operations platform.",
+    "pricing": "Pricing not published; schedule a demo",
+    "url": "https://www.accubar.com/"
+  },
+  {
+    "slug": "tablein",
+    "name": "Tablein",
+    "category": "ordering",
+    "description": "Table booking system for restaurants in 50+ countries: online reservations from your website, Google and Instagram with the same booking rules on every channel, a live floor plan on every screen, walk-ins and text waitlist, arrival pacing for the kitchen, reminders and card guarantees against no-shows, paid experiences and prepayments, guest profiles with requests and allergies, feedback and no-show reporting, plus a translated restaurant page. 16 functions included.",
+    "pricing": "One subscription, no per-guest fees or commissions; see site for plans",
+    "url": "https://www.tablein.com/"
   }
 ]
