@@ -911,5 +911,13 @@
     "description": "Table booking system for restaurants in 50+ countries: online reservations from your website, Google and Instagram with the same booking rules on every channel, a live floor plan on every screen, walk-ins and text waitlist, arrival pacing for the kitchen, reminders and card guarantees against no-shows, paid experiences and prepayments, guest profiles with requests and allergies, feedback and no-show reporting, plus a translated restaurant page. 16 functions included.",
     "pricing": "One subscription, no per-guest fees or commissions; see site for plans",
     "url": "https://www.tablein.com/"
+  },
+  {
+    "slug": "gotab",
+    "name": "GoTab",
+    "category": "pos",
+    "description": "Entertainment commerce platform and POS built for breweries, food halls, restaurants and entertainment venues. Includes a point of sale, mobile QR order and pay for dine-in, take-out and delivery, a kitchen display system, handheld Pocket POS and self-ordering kiosks. Runs on any internet-connected Android, iOS or Windows tablet or phone, so you can use existing hardware, and integrates with other operator tools.",
+    "pricing": "Basic $15/mo, Pro $99/mo, Sync $229/mo (cloud and on-premises), plus transaction-based processing fees",
+    "url": "https://gotab.com/"
   }
 ]
