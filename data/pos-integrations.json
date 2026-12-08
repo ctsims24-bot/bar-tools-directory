@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-08",
   "method": "Each integration is listed on the tool vendor's official integrations/partners page or the POS's official marketplace/integration docs (source linked). Unconfirmed integrations are omitted.",
   "pos": [
     {
@@ -217,6 +217,10 @@
           "tool": "popmenu",
           "source": "https://squareup.com/us/en/app-marketplace/app/popmenu",
           "note": "Square App Marketplace listing"
+        },
+        {
+          "tool": "resy",
+          "source": "https://tock.zendesk.com/hc/en-us/articles/54987840043924-Integrating-with-Square-Overview"
         }
       ]
     },
@@ -459,6 +463,10 @@
         {
           "tool": "7shifts",
           "source": "https://www.7shifts.com/integrations/upserve/"
+        },
+        {
+          "tool": "resy",
+          "source": "https://tock.zendesk.com/hc/en-us/articles/360044948292-Integrating-with-Lightspeed-Overview"
         }
       ]
     },
@@ -490,6 +498,10 @@
           "tool": "7shifts",
           "source": "https://kb.7shifts.com/hc/en-us/articles/49200838188691-POS-Integration-Partners",
           "note": "Oracle Micros Simphony, Micros 3700"
+        },
+        {
+          "tool": "resy",
+          "source": "https://tock.zendesk.com/hc/en-us/articles/23959116291604-Integrating-with-Micros-Simphony-3700-POS-Overview"
         }
       ]
     },
