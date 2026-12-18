@@ -458,7 +458,7 @@
     "name": "Resy",
     "category": "ordering",
     "description": "American Express-backed reservation platform for restaurants, bars and wineries with waitlists, guest profiles, deposits and prepayment, ticketed experiences and events; Tock is now part of Resy.",
-    "pricing": "Tiered plans; book a demo",
+    "pricing": "Platform and Essential $289/mo; Platform 360 and Premium $459/mo; no per-cover fees. Essential and Premium are powered by Tock (3% and 2% fee on prepayments)",
     "url": "https://resyos.com"
   },
   {
@@ -927,5 +927,21 @@
     "description": "Bar and restaurant beverage inventory management service run by local inventory specialists. They collect stock on hand, new purchases, sales, recipes and costs from your venue, analyze it in Barmetrix's proprietary software, then present the findings with specific, measurable fixes for over-pouring, giveaways, draft leaks, POS setup and supplier delivery issues. Counts repeat weekly, bi-weekly or monthly; 20+ years in business, 10,000+ venues served, offices in 7 countries.",
     "pricing": "Service-based; contact for pricing",
     "url": "https://www.barmetrix.com/"
+  },
+  {
+    "slug": "skytab",
+    "name": "Shift4 Dine (SkyTab)",
+    "category": "pos",
+    "description": "Restaurant POS from Shift4. SkyTab POS was rebranded Shift4 Dine on May 12, 2026. The software, account, integrations, reporting and support stay the same. The published table-service bundle is a 14-inch touchscreen workstation, card reader, cash drawer, receipt printer and POS software. The published offer also includes online ordering, marketing and loyalty, reservations and waitlist, and a website builder.",
+    "pricing": "Table-service bundle $29.99/mo with $0 due upfront (a merchant processing agreement is required); standard card rate on the checkout page is 2.75% + $0.15",
+    "url": "https://www.skytab.com/"
+  },
+  {
+    "slug": "cuboh",
+    "name": "Cuboh",
+    "category": "ordering",
+    "description": "Pulls DoorDash, Uber Eats, Grubhub and other delivery-app orders onto one tablet and into the POS. Auto-accepts orders, updates menus across those apps from one place, and includes a commission-free direct online ordering page. For restaurants and virtual kitchens. Cancel anytime.",
+    "pricing": "Low-Volume $119/mo (up to $20k a month in online orders), Mid-Volume $169/mo ($20k to $30k), High-Volume $229/mo (over $30k); multi-location pricing is custom",
+    "url": "https://www.cuboh.com/"
   }
 ]
