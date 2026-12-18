@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-18",
   "method": "Each integration is listed on the tool vendor's official integrations/partners page or the POS's official marketplace/integration docs (source linked). Unconfirmed integrations are omitted.",
   "pos": [
     {
@@ -636,9 +636,9 @@
     },
     {
       "slug": "skytab",
-      "name": "Shift4 SkyTab (Harbortouch)",
+      "name": "Shift4 Dine (SkyTab)",
       "url": "https://www.skytab.com",
-      "tool_slug": null,
+      "tool_slug": "skytab",
       "integrations": [
         {
           "tool": "marketman",
