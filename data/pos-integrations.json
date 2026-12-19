@@ -665,7 +665,7 @@
       "slug": "focus",
       "name": "Focus POS",
       "url": "https://www.focuspos.com",
-      "tool_slug": null,
+      "tool_slug": "focus",
       "integrations": [
         {
           "tool": "wisk",
@@ -680,9 +680,9 @@
     },
     {
       "slug": "par-brink",
-      "name": "PAR Brink POS",
-      "url": "https://partech.com",
-      "tool_slug": null,
+      "name": "PAR POS (Brink)",
+      "url": "https://partech.com/solutions/cloud-pos/",
+      "tool_slug": "par-brink",
       "integrations": [
         {
           "tool": "bevspot",

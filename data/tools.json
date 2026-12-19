@@ -943,5 +943,21 @@
     "description": "Pulls DoorDash, Uber Eats, Grubhub and other delivery-app orders onto one tablet and into the POS. Auto-accepts orders, updates menus across those apps from one place, and includes a commission-free direct online ordering page. For restaurants and virtual kitchens. Cancel anytime.",
     "pricing": "Low-Volume $119/mo (up to $20k a month in online orders), Mid-Volume $169/mo ($20k to $30k), High-Volume $229/mo (over $30k); multi-location pricing is custom",
     "url": "https://www.cuboh.com/"
+  },
+  {
+    "slug": "focus",
+    "name": "Focus POS",
+    "category": "pos",
+    "description": "Bar and nightclub POS. Bartenders keep unlimited tabs on screen, open or close a tab by swiping a card or typing a name, and repeat a round with one touch. Includes drink-recipe lookup, pricing tiers, age verification, and liquor inventory integration. Add-ons on the bar page include loyalty, gift cards, and order-and-pay at the table.",
+    "pricing": "Request a demo; no public price on the bar POS page",
+    "url": "https://www.focuspos.com/industries/bar-pos/"
+  },
+  {
+    "slug": "par-brink",
+    "name": "PAR POS (Brink)",
+    "category": "pos",
+    "description": "Cloud restaurant POS from PAR Technology. Brink POS was renamed PAR POS on September 12, 2024. Orders go to the kitchen and back office with live inventory and sales updates, and menus, prices, and reports can be changed remotely. PAR cites 99.99% uptime, 200 million-plus transactions a month, staff training under 30 minutes, and an open API with 350+ integrations.",
+    "pricing": "Quote-based. Plans for one location or many; contact PAR sales",
+    "url": "https://partech.com/solutions/cloud-pos/"
   }
 ]
