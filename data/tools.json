@@ -959,5 +959,21 @@
     "description": "Cloud restaurant POS from PAR Technology. Brink POS was renamed PAR POS on September 12, 2024. Orders go to the kitchen and back office with live inventory and sales updates, and menus, prices, and reports can be changed remotely. PAR cites 99.99% uptime, 200 million-plus transactions a month, staff training under 30 minutes, and an open API with 350+ integrations.",
     "pricing": "Quote-based. Plans for one location or many; contact PAR sales",
     "url": "https://partech.com/solutions/cloud-pos/"
+  },
+  {
+    "slug": "ncr-aloha",
+    "name": "Aloha POS (NCR Voyix)",
+    "category": "pos",
+    "description": "Restaurant POS from NCR Voyix, with Aloha at the core of its cloud-connected system. Staff take orders and payments at the counter, tableside, or on a handheld, including tabs, check transfers, chip, tap, Apple Pay and Google Wallet. Orders route to the kitchen. Menus, prices and item availability can be set by channel, location or time of day. Built to keep selling through a network drop. Covers quick service, fast casual and table service, including drive-thru and pay-at-table. Aloha Next is the cloud-enabled version built on Aloha POS.",
+    "pricing": "Quote-based. NCR Voyix says the price depends on deployment, locations, capabilities and services",
+    "url": "https://www.ncrvoyix.com/platform/restaurant-applications/ordering-fulfillment/point-of-sale"
+  },
+  {
+    "slug": "union",
+    "name": "Union",
+    "category": "pos",
+    "description": "Cloud POS for high-volume bars and restaurants. Holds 1,000 or more tabs with no lag, captures card payments when the connection drops, and closes every open tab with one button at the end of the night. Includes a live 86 countdown on items and modifiers, and guest-led ordering. 24/7 US-based phone support and a local account manager are included at no extra fee.",
+    "pricing": "Request a demo; no public price on the POS page",
+    "url": "https://getunion.com/product-feature/point-of-sale/"
   }
 ]
