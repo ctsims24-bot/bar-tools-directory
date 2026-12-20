@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "method": "Each integration is listed on the tool vendor's official integrations/partners page or the POS's official marketplace/integration docs (source linked). Unconfirmed integrations are omitted.",
   "pos": [
     {
@@ -365,7 +365,7 @@
       "slug": "ncr-aloha",
       "name": "NCR Aloha",
       "url": "https://www.ncrvoyix.com/platform/restaurant-applications/ordering-fulfillment/point-of-sale",
-      "tool_slug": null,
+      "tool_slug": "ncr-aloha",
       "integrations": [
         {
           "tool": "bevspot",
@@ -610,7 +610,7 @@
       "slug": "squirrel",
       "name": "Squirrel Systems",
       "url": "https://www.squirrelsystems.com",
-      "tool_slug": null,
+      "tool_slug": "squirrel-pos",
       "integrations": [
         {
           "tool": "craftable",
