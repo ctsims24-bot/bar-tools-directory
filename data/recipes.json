@@ -1,5 +1,45 @@
 [
   {
+    "slug": "classic-champagne-cocktail",
+    "name": "Classic Champagne Cocktail",
+    "why_trending": "Absolut's 3 New Year's Eve Cocktails guide, updated Dec 15, 2026, leads with the Classic Champagne Cocktail for the midnight toast: cognac and bitters over a sugar cube, topped with Champagne.",
+    "ingredients": [
+      "25 ml cognac",
+      "3 dashes bitters",
+      "1 sugar cube",
+      "Champagne, to top",
+      "Orange zest, to garnish"
+    ],
+    "spec_note": "Place a white sugar cube on a saucer and coat it with bitters. Put the cube in a Champagne flute with tongs, pour in the cognac, top up with Champagne (Absolut does not publish a Champagne amount), and garnish with an orange twist. Recipe and measurements as published by Absolut.",
+    "sources": [
+      {
+        "name": "Absolut, 3 New Year's Eve Cocktails To Make at Home (updated Dec 15, 2026)",
+        "url": "https://absolut.com/en/blog/cocktails-and-mixology/new-years-eve-cocktails-for-2026"
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
+    "slug": "pistachio-martini",
+    "name": "Pistachio Martini",
+    "why_trending": "Absolut's 3 New Year's Eve Cocktails guide, updated Dec 15, 2026, features a Pistachio Martini as the dessert drink for New Year's Eve: vanilla vodka, amaretto and pistachio cream liqueur shaken and poured over pistachio ice cream.",
+    "ingredients": [
+      "40 ml Absolut Vanilia",
+      "10 ml amaretto",
+      "25 ml pistachio cream liqueur",
+      "1 scoop pistachio ice cream",
+      "1 pinch pistachio nuts"
+    ],
+    "spec_note": "Shake the Vanilia, amaretto and pistachio cream liqueur with ice until frosty, strain and shake again without ice to emulsify, then pour through a fine strainer over a scoop of pistachio ice cream in a martini glass and garnish with pistachio nuts. Recipe and measurements as published by Absolut.",
+    "sources": [
+      {
+        "name": "Absolut, 3 New Year's Eve Cocktails To Make at Home (updated Dec 15, 2026)",
+        "url": "https://absolut.com/en/blog/cocktails-and-mixology/new-years-eve-cocktails-for-2026"
+      }
+    ],
+    "updated": "2026-12-21"
+  },
+  {
     "slug": "cranberry-old-fashioned",
     "name": "Cranberry Old Fashioned",
     "why_trending": "Published Nov 19, 2026 by Food & Wine as a three-ingredient Thanksgiving Old Fashioned that uses leftover homemade cranberry sauce. Also featured Nov 20 in F&W's \"3 Simple Cocktails to Serve This Thanksgiving\" as the dinner pour.",
