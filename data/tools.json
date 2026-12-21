@@ -975,5 +975,21 @@
     "description": "Cloud POS for high-volume bars and restaurants. Holds 1,000 or more tabs with no lag, captures card payments when the connection drops, and closes every open tab with one button at the end of the night. Includes a live 86 countdown on items and modifiers, and guest-led ordering. 24/7 US-based phone support and a local account manager are included at no extra fee.",
     "pricing": "Request a demo; no public price on the POS page",
     "url": "https://getunion.com/product-feature/point-of-sale/"
+  },
+  {
+    "slug": "hungerrush",
+    "name": "HungerRush",
+    "category": "pos",
+    "description": "Cloud restaurant POS built for pizza and delivery operators since 2003. One login covers the POS, online ordering, delivery dispatch, and reporting, with pizza and modifier logic for complex orders and multi-location menus. HungerRush cites 16,000+ locations and $5B+ in payments processed annually. Its OrderAI add-on answers phone calls and sends the order straight to the POS.",
+    "pricing": "Base package from $149/month all-in on a 36-month agreement, hardware included at $0 down. Add-on modules are quoted separately",
+    "url": "https://www.hungerrush.com/platform/point-of-sale/"
+  },
+  {
+    "slug": "pourmybeer",
+    "name": "PourMyBeer",
+    "category": "bar-equipment",
+    "description": "Automated self-pour tap walls, stations, and a tap trailer for bars, taprooms, and food halls. Guests pour beer, wine, batched cocktails, kombucha, or cold brew with a prepaid card, RFID wristband or card, QR code, or tap-and-pour payment, and pay by the ounce poured. PourMyBeer offers real-time beverage reporting and POS integrations.",
+    "pricing": "Request a quote; no public price on the official site",
+    "url": "https://pourmybeer.com/"
   }
 ]
