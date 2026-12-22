@@ -991,5 +991,21 @@
     "description": "Automated self-pour tap walls, stations, and a tap trailer for bars, taprooms, and food halls. Guests pour beer, wine, batched cocktails, kombucha, or cold brew with a prepaid card, RFID wristband or card, QR code, or tap-and-pour payment, and pay by the ounce poured. PourMyBeer offers real-time beverage reporting and POS integrations.",
     "pricing": "Request a quote; no public price on the official site",
     "url": "https://pourmybeer.com/"
+  },
+  {
+    "slug": "ipourit",
+    "name": "iPourIt",
+    "category": "bar-equipment",
+    "description": "Self-pour tap walls and plug-and-pour kiosks for beer, wine, liquor, cocktails, cold brew, hard cider, and seltzer. Guests pour with an RFID wristband or card and pay by the ounce. Each tap has a 7-inch screen with tasting notes, ABV, IBU, and a live keg meter. Kiosks can connect to a POS. Founded in 2012 in Lake Forest, California. The about page lists 8,800+ self-serve taps.",
+    "pricing": "About $1,350 per tap on the FAQ (typical range $1,100 to $1,600); homepage financing from $604/month. Subscription: $0.01/oz beer, $0.02/oz cocktails and non-alcoholic drinks, $0.03/oz wine. Request a quote",
+    "url": "https://ipouritinc.com/"
+  },
+  {
+    "slug": "rpower",
+    "name": "RPOWER POS",
+    "category": "pos",
+    "description": "Restaurant and bar POS for fine dining, nightclubs, counter service, cafeterias, delivery, and pickup. The bar and nightclub setup includes open and standee tabs, beverage enforcement, and day-and-time profit centers. Hybrid cloud and local software with offline mode, 100+ integrations, and pay at the table, counter, or phone. RPOWER cites 9,000+ systems deployed.",
+    "pricing": "Book a demo or find a reseller; no public price on the official site",
+    "url": "https://www.rpowerpos.com/"
   }
 ]
