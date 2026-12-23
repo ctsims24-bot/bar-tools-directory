@@ -1007,5 +1007,21 @@
     "description": "Restaurant and bar POS for fine dining, nightclubs, counter service, cafeterias, delivery, and pickup. The bar and nightclub setup includes open and standee tabs, beverage enforcement, and day-and-time profit centers. Hybrid cloud and local software with offline mode, 100+ integrations, and pay at the table, counter, or phone. RPOWER cites 9,000+ systems deployed.",
     "pricing": "Book a demo or find a reseller; no public price on the official site",
     "url": "https://www.rpowerpos.com/"
+  },
+  {
+    "slug": "marqii",
+    "name": "Marqii",
+    "category": "ordering",
+    "description": "Digital hospitality platform for bars and restaurants that automates online menu updates, business listings across 70+ publishers and review management. Syncs menus with POS systems, provides website widgets for hours, menus and FAQs, monitors and responds to reviews across Google, Yelp, Facebook and delivery apps, and includes an MCP server for AI platforms plus AI-suggested review responses on higher tiers.",
+    "pricing": "Base $90/mo, Growth $145/mo, Scale $180/mo, Full Suite + Host $250/mo per location (annual contract)",
+    "url": "https://marqii.com/"
+  },
+  {
+    "slug": "libdib",
+    "name": "LibDib",
+    "category": "wine-bar",
+    "description": "Licensed wholesale alcohol distributor with an online marketplace for bars, restaurants and retail buyers. Lets beverage directors discover and order emerging and small-batch wine, spirits, wine- and spirits-based RTDs and non-alcoholic brands directly online, request samples, track deliveries and set reorder reminders.",
+    "pricing": "Free to sign up for licensed hospitality buyers (wholesale product pricing on orders)",
+    "url": "https://libdib.com/"
   }
 ]
