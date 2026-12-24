@@ -1023,5 +1023,21 @@
     "description": "Licensed wholesale alcohol distributor with an online marketplace for bars, restaurants and retail buyers. Lets beverage directors discover and order emerging and small-batch wine, spirits, wine- and spirits-based RTDs and non-alcoholic brands directly online, request samples, track deliveries and set reorder reminders.",
     "pricing": "Free to sign up for licensed hospitality buyers (wholesale product pricing on orders)",
     "url": "https://libdib.com/"
+  },
+  {
+    "slug": "scannabar",
+    "name": "Scannabar",
+    "category": "inventory",
+    "description": "Bar inventory and liquor control software (since 1998) for bars, restaurants, hotels, nightclubs and country clubs. Places a bar code along each bottle's height to measure exact remaining levels instead of eyeballing—letting one operator count roughly 120 bottles in 15 minutes and reconcile against sales across single or multi-outlet properties, hosted in your cloud or Scannabar's.",
+    "pricing": "Custom quote (15-minute demo for pricing)",
+    "url": "https://www.scannabar.com/"
+  },
+  {
+    "slug": "berg-liquor-controls",
+    "name": "Berg Liquor Controls",
+    "category": "bar-equipment",
+    "description": "Electronic liquor, beer and wine dispensing and pour-control hardware with direct POS/ECR integration so sales dollars are captured as each drink is poured. Scales from standalone bar dispensers and high-speed guns to multi-bar venues via Berg Dispenser Network and Berg Infinity Network software for real-time inventory and cash tracking, with NSF/ANSI and CE certified systems.",
+    "pricing": "Custom quote via sales/distributor",
+    "url": "https://bergliquorcontrols.com/"
   }
 ]
