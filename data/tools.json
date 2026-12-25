@@ -1039,5 +1039,21 @@
     "description": "Electronic liquor, beer and wine dispensing and pour-control hardware with direct POS/ECR integration so sales dollars are captured as each drink is poured. Scales from standalone bar dispensers and high-speed guns to multi-bar venues via Berg Dispenser Network and Berg Infinity Network software for real-time inventory and cash tracking, with NSF/ANSI and CE certified systems.",
     "pricing": "Custom quote via sales/distributor",
     "url": "https://bergliquorcontrols.com/"
+  },
+  {
+    "slug": "commerce7",
+    "name": "Commerce7",
+    "category": "wine-bar",
+    "description": "Connected direct-to-consumer commerce platform built for wineries and tasting rooms, used by 3,500+ wineries worldwide. Combines tasting-room POS, wine clubs and subscriptions (with member skip/swap/customize tools), ecommerce, reservations, CRM, WinePulse analytics, and restaurant tools and allocations on Basic plans and up.",
+    "pricing": "Lite $59/mo (0% tx fee, up to $100K annual DTC revenue), Basic $149/mo (+1.5%), Pro $399/mo (+1%), Experience $1,249/mo (+0.75%), custom Enterprise",
+    "url": "https://www.commerce7.com/"
+  },
+  {
+    "slug": "glastender",
+    "name": "Glastender",
+    "category": "bar-equipment",
+    "description": "Family-owned U.S. commercial bar equipment manufacturer (since 1969, Saginaw, MI) across five product families: bar fabrication, bar refrigeration, beverage dispensing, foodservice, and commercial glasswashers. Includes Glastender Designer, an interactive bar layout tool for planning equipment placement and visualizing bar builds.",
+    "pricing": "Custom quote via dealer/sales",
+    "url": "https://www.glastender.com/"
   }
 ]
