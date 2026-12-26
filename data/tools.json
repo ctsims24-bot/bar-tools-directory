@@ -1055,5 +1055,24 @@
     "description": "Family-owned U.S. commercial bar equipment manufacturer (since 1969, Saginaw, MI) across five product families: bar fabrication, bar refrigeration, beverage dispensing, foodservice, and commercial glasswashers. Includes Glastender Designer, an interactive bar layout tool for planning equipment placement and visualizing bar builds.",
     "pricing": "Custom quote via dealer/sales",
     "url": "https://www.glastender.com/"
+  },
+  {
+    "slug": "digitalpour",
+    "name": "DigitalPour",
+    "category": "wine-bar",
+    "also": [
+      "inventory"
+    ],
+    "description": "Digital beverage menu and draft inventory platform for bars and taprooms (since 2011). Syncs big-screen TV menus, web menus, print menus, back-of-house keg operations, and a patron app across beer, wine, cider, sake, kombucha, and coffee, with POS integrations including Clover, Square, Heartland, Lavu, Revel, Lightspeed Series L, Aloha, MICROS 3700, Rezku, and Focus so keg changes update the POS automatically.",
+    "pricing": "Custom quote (month-to-month, no contracts, 24/7 US-based support)",
+    "url": "https://www.digitalpour.com/"
+  },
+  {
+    "slug": "perlick",
+    "name": "Perlick",
+    "category": "bar-equipment",
+    "description": "Commercial bar and beverage equipment manufacturer with over 100 years in the bar industry. Covers five commercial product categories: refrigeration and storage cabinets, underbar equipment, beverage dispensing, brewery fittings and components, and glass washing, plus bar layout examples, design files, and replacement parts.",
+    "pricing": "Custom quote via dealer/sales",
+    "url": "https://www.perlick.com/commercial"
   }
 ]
