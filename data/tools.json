@@ -1074,5 +1074,21 @@
     "description": "Commercial bar and beverage equipment manufacturer with over 100 years in the bar industry. Covers five commercial product categories: refrigeration and storage cabinets, underbar equipment, beverage dispensing, brewery fittings and components, and glass washing, plus bar layout examples, design files, and replacement parts.",
     "pricing": "Custom quote via dealer/sales",
     "url": "https://www.perlick.com/commercial"
+  },
+  {
+    "slug": "krowne",
+    "name": "Krowne",
+    "category": "bar-equipment",
+    "description": "Family-owned, USA-manufacturing maker of underbar bar systems, refrigeration, beverage dispensing systems, plumbing, gas connectors, hand sinks, casters and water filtration. Offers the Alchemy Series mise-en-place workstations, configurable Adaptive Stations with speed-swap plumbing connections, and a Bar Ambassador Program for collaborative bar design.",
+    "pricing": "Custom quote via dealer/sales",
+    "url": "https://krowne.com/"
+  },
+  {
+    "slug": "micro-matic",
+    "name": "Micro Matic",
+    "category": "bar-equipment",
+    "description": "Beverage dispensing company with over 70 years in the business, serving customers in 120+ countries. Designs and engineers draft beer systems for everything on tap as a full-service provider from concept to pour, plus the NSF-certified HYDRO water dispensing system for ambient, chilled and carbonated water.",
+    "pricing": "Custom quote via sales",
+    "url": "https://www.micromatic.com/"
   }
 ]
