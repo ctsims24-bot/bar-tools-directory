@@ -1090,5 +1090,21 @@
     "description": "Beverage dispensing company with over 70 years in the business, serving customers in 120+ countries. Designs and engineers draft beer systems for everything on tap as a full-service provider from concept to pour, plus the NSF-certified HYDRO water dispensing system for ambient, chilled and carbonated water.",
     "pricing": "Custom quote via sales",
     "url": "https://www.micromatic.com/"
+  },
+  {
+    "slug": "barvision",
+    "name": "BarVision",
+    "category": "inventory",
+    "description": "Beverage performance reporting for bars, hotels, venues and events. SmartSpouts automatically track every pour (volume, time and bartender), match recorded pours to POS transactions, and use AI to flag overpours, missed charges and performance gaps across bartenders, shifts and locations, with enterprise benchmarking and a single-venue plan for 1–5 bars.",
+    "pricing": "Custom quote via sales",
+    "url": "https://www.barvision.com/"
+  },
+  {
+    "slug": "ziosk",
+    "name": "Ziosk",
+    "category": "ordering",
+    "description": "Guest engagement platform at the table, offering a digital check presenter and a guest-facing tabletop tablet for pay-at-the-table, add-on drink and item orders, loyalty enrollment and real-time guest feedback. Integrates with existing POS, payment gateways and processors, and loyalty platforms without replacing the POS.",
+    "pricing": "Custom quote via sales",
+    "url": "https://www.ziosk.com/"
   }
 ]
