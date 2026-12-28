@@ -1,5 +1,76 @@
 [
   {
+    "slug": "bloody-molly",
+    "name": "Bloody Molly",
+    "why_trending": "Google's 2026 Year in Search data ranked the Bloody Molly, an Irish take on the Bloody Mary made with Jameson Irish whiskey in place of vodka, as the No. 1 trending cocktail in the US (The Spirits Business, Dec 10, 2026; The Drinks Business, Dec 9, 2026).",
+    "ingredients": [
+      "40 ml Jameson Irish Whiskey",
+      "120 ml tomato juice",
+      "Ice cubes",
+      "1 teaspoon lemon juice",
+      "2 dashes Tabasco sauce",
+      "2 dashes Worcestershire sauce",
+      "1 teaspoon celery salt",
+      "2 twists freshly cracked black pepper",
+      "Garnish: 1 stick celery",
+      "Garnish (optional): 1 whole prawn or shrimp"
+    ],
+    "spec_note": "Add all ingredients to a highball glass with ice and stir gently. Garnish with a celery stick and freshly cracked black pepper, and, if you like seafood, a prawn or shrimp. Recipe and measurements as published by Jameson.",
+    "sources": [
+      {
+        "name": "Jameson, The Bloody Molly Cocktail Recipe",
+        "url": "https://www.jamesonwhiskey.com/en-US/drinks/the-bloody-molly"
+      },
+      {
+        "name": "The Spirits Business, 2026's top trending cocktails revealed (Dec 10, 2026)",
+        "url": "https://www.thespiritsbusiness.com/2026/12/2026s-top-trending-cocktails-revealed/"
+      },
+      {
+        "name": "The Drinks Business, The Bloody Molly is Google's top trending drinks search of 2026 (Dec 9, 2026)",
+        "url": "https://www.thedrinksbusiness.com/2026/12/the-bloody-molly-becomes-top-trending-drinks-search-of-2026/"
+      }
+    ],
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "kir-royale",
+    "name": "Kir Royale",
+    "why_trending": "Good Housekeeping's 25 Best New Year's Eve Drinks (published Dec 24, 2026) includes the Kir Royale, calling it a French celebration favorite and noting that crème de cassis, the blackcurrant liqueur, had a major moment in 2026.",
+    "ingredients": [
+      "1/2 oz crème de cassis",
+      "4 to 5 oz chilled champagne",
+      "Garnish (if desired): lemon twist or raspberries"
+    ],
+    "spec_note": "Pour 1/2 ounce crème de cassis into a chilled champagne flute. Top with 4 to 5 ounces chilled champagne and garnish with a lemon twist or raspberries, if desired. Recipe and measurements as published by Good Housekeeping.",
+    "sources": [
+      {
+        "name": "Good Housekeeping, 25 Best New Year's Eve Drinks (Dec 24, 2026)",
+        "url": "https://www.goodhousekeeping.com/holidays/a74771559/best-new-years-eve-drinks/"
+      }
+    ],
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "french-75",
+    "name": "French 75",
+    "why_trending": "Good Housekeeping's 25 Best New Year's Eve Drinks (published Dec 24, 2026) lists the French 75 among its NYE pours, describing it as light, bubbly, and packing a sneaky punch.",
+    "ingredients": [
+      "1 oz gin",
+      "1/2 oz fresh lemon juice",
+      "1/2 oz simple syrup",
+      "3 to 4 oz chilled champagne",
+      "Garnish: lemon twist"
+    ],
+    "spec_note": "Fill a cocktail shaker with ice, then add 1 ounce gin, 1/2 ounce fresh lemon juice, and 1/2 ounce simple syrup. Shake until well chilled, then strain into a chilled champagne flute. Top with 3 to 4 ounces chilled champagne and garnish with a lemon twist. Recipe and measurements as published by Good Housekeeping.",
+    "sources": [
+      {
+        "name": "Good Housekeeping, 25 Best New Year's Eve Drinks (Dec 24, 2026)",
+        "url": "https://www.goodhousekeeping.com/holidays/a74771559/best-new-years-eve-drinks/"
+      }
+    ],
+    "updated": "2026-12-28"
+  },
+  {
     "slug": "classic-champagne-cocktail",
     "name": "Classic Champagne Cocktail",
     "why_trending": "Absolut's 3 New Year's Eve Cocktails guide, updated Dec 15, 2026, leads with the Classic Champagne Cocktail for the midnight toast: cognac and bitters over a sugar cube, topped with Champagne.",
