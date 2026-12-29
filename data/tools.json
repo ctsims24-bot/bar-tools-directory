@@ -1106,5 +1106,13 @@
     "description": "Guest engagement platform at the table, offering a digital check presenter and a guest-facing tabletop tablet for pay-at-the-table, add-on drink and item orders, loyalty enrollment and real-time guest feedback. Integrates with existing POS, payment gateways and processors, and loyalty platforms without replacing the POS.",
     "pricing": "Custom quote via sales",
     "url": "https://www.ziosk.com/"
+  },
+  {
+    "slug": "soundhound",
+    "name": "SoundHound AI",
+    "category": "ai",
+    "description": "Voice AI for restaurants. Its OASYS voice-native agentic platform takes orders for pickup and delivery over the phone, SMS, apps, drive-thru and in-car voice assistants, and gives back-of-house staff on-demand handbook answers. Used by brands including White Castle, Jersey Mike's, Casey's and Torchy's Tacos.",
+    "pricing": "Custom quote via sales",
+    "url": "https://www.soundhound.com/restaurants/"
   }
 ]
