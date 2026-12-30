@@ -1114,5 +1114,13 @@
     "description": "Voice AI for restaurants. Its OASYS voice-native agentic platform takes orders for pickup and delivery over the phone, SMS, apps, drive-thru and in-car voice assistants, and gives back-of-house staff on-demand handbook answers. Used by brands including White Castle, Jersey Mike's, Casey's and Torchy's Tacos.",
     "pricing": "Custom quote via sales",
     "url": "https://www.soundhound.com/restaurants/"
+  },
+  {
+    "slug": "fintech",
+    "name": "Fintech",
+    "category": "inventory",
+    "description": "Alcohol invoice data and payments platform. PaymentSource automates payments for food, supplies and regulated alcohol, captures and GL-codes invoices from any vendor or distributor, and delivers one clean invoice file into your back-office system, plus spend reports like Cost Variance and Top Spend by Distributor. Integrates with QuickBooks Online.",
+    "pricing": "Custom quote via sales",
+    "url": "https://www.fintech.com/"
   }
 ]
