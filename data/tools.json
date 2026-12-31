@@ -1122,5 +1122,13 @@
     "description": "Alcohol invoice data and payments platform. PaymentSource automates payments for food, supplies and regulated alcohol, captures and GL-codes invoices from any vendor or distributor, and delivers one clean invoice file into your back-office system, plus spend reports like Cost Variance and Top Spend by Distributor. Integrates with QuickBooks Online.",
     "pricing": "Custom quote via sales",
     "url": "https://www.fintech.com/"
+  },
+  {
+    "slug": "schedulefly",
+    "name": "Schedulefly",
+    "category": "scheduling",
+    "description": "Simple staff scheduling software for independent restaurants, around since 2007. Build schedules in minutes, approve shift trades and time-off requests, text the whole team, and watch labor costs. Works on iPhone, Android, tablet and desktop. Rated 4.9/5 on Capterra.",
+    "pricing": "$30-$60/mo flat by staff size (up to 79 staff); 30-day free trial, no contract",
+    "url": "https://www.schedulefly.com/"
   }
 ]
