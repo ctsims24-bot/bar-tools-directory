@@ -1130,5 +1130,13 @@
     "description": "Simple staff scheduling software for independent restaurants, around since 2007. Build schedules in minutes, approve shift trades and time-off requests, text the whole team, and watch labor costs. Works on iPhone, Android, tablet and desktop. Rated 4.9/5 on Capterra.",
     "pricing": "$30-$60/mo flat by staff size (up to 79 staff); 30-day free trial, no contract",
     "url": "https://www.schedulefly.com/"
+  },
+  {
+    "slug": "voosh",
+    "name": "Voosh",
+    "category": "ai",
+    "description": "AI restaurant operations automation for third-party delivery. Auto-identifies and appeals disputed orders on DoorDash, Uber Eats and Grubhub, reconciles payouts against POS data, auto-replies to marketplace reviews, and recalculates promo ROI on real sales and spend with a dedicated strategist.",
+    "pricing": "Contact Voosh for pricing",
+    "url": "https://www.voosh.ai/"
   }
 ]
