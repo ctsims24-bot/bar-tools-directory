@@ -1138,5 +1138,13 @@
     "description": "AI restaurant operations automation for third-party delivery. Auto-identifies and appeals disputed orders on DoorDash, Uber Eats and Grubhub, reconciles payouts against POS data, auto-replies to marketplace reviews, and recalculates promo ROI on real sales and spend with a dedicated strategist.",
     "pricing": "Contact Voosh for pricing",
     "url": "https://www.voosh.ai/"
+  },
+  {
+    "slug": "tabski",
+    "name": "Tabski",
+    "category": "pos",
+    "description": "POS built for restaurants, bars, breweries and multi-vendor food halls. Commercial countertop terminals, server handhelds with tableside payment, kitchen display screens, QR and mobile ordering, and one ledger for sales and reporting. Food halls get one cart across every vendor with nightly split payouts.",
+    "pricing": "Contact Tabski for pricing",
+    "url": "https://www.tabski.com/"
   }
 ]
